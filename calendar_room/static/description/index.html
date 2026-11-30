@@ -3,9 +3,9 @@
     <div class="col-8">
       <h1 class="mt-4">Calendar Room Booker</h1>
       <h2 style="color: #acacac">
-        Reserve a room with calendar event creation.
+        Book a meeting room straight from a calendar event.
       </h2>
-      <h3 style="color: #c1c1c1">Version: <strong>V17.</strong>1.0.0</h3>
+      <h3 style="color: #c1c1c1">Version: <strong>V17.</strong>2.0.0</h3>
     </div>
     <div class="col">
       <div class="text-center">
@@ -28,12 +28,21 @@
 
 <section class="m-4">
   <h2 class="mt-2 mb-4" style="text-decoration-line: underline">Description</h2>
-  <p class="lead">    
-    Create a room booking while creating calendar's event. <br />
-    Booking will be edited accordingly to event. <br />
-    Working with recurring events!<br />
-
+  <p class="lead">
+    Odoo Enterprise ships the <strong>Meeting Rooms</strong> app, but a calendar
+    event and a room booking know nothing about each other.
+    This module links them.
   </p>
+  <ul class="lead">
+    <li>Pick a <strong>Room</strong> on a calendar event &ndash; the room is booked for the event time.</li>
+    <li>Time, duration, room, all-day and privacy changes update the booking.</li>
+    <li>Archiving or deleting the event frees the room.</li>
+    <li>Recurrent events book every occurrence.</li>
+    <li>Moving or deleting the booking in Meeting Rooms (e.g. Gantt drag and drop) updates the event.</li>
+    <li>Double booking is refused by the Meeting Rooms availability check.</li>
+    <li>Private events appear as &quot;Private meeting&quot; in Meeting Rooms.</li>
+    <li>The room fills an empty event location, so invitations show it.</li>
+  </ul>
 </section>
 
 <section class="m-4">
@@ -42,17 +51,16 @@
     <div class="col-auto">
       <p>Select a room while creating a new calendar event.</p>
       <br />
-      <a href="https://myodoo.pl" target="_blank"
-        ><img
-          src="room.png"
-          class="img-fluid"
-          alt="myOdoo.pl"
-          style="width: 600px; height: 400px"
-      /></a> 
-      <br />     
+      <img
+        src="room.png"
+        class="img-fluid"
+        alt="Room field on a calendar event"
+        style="width: 600px; height: 400px"
+      />
+      <br />
       <p>
-        After saving the calendar event, new room booking record is created. <br /> 
-        All Your's feature changes to the event will also be automatically moved to the booking!
+        After saving the event, the room is booked in Meeting Rooms. <br />
+        Later changes to the event are applied to the booking automatically.
       </p>
     </div>
   </div>
@@ -63,7 +71,8 @@
     Installation
   </h2>
   <p class="lead">
-    This module requires Odoos 'calendar' and 'room' to be installed.
+    Requires the <strong>Calendar</strong> and <strong>Meeting Rooms</strong>
+    (Enterprise) apps.
   </p>
   <hr />
   <p class="lead">
@@ -74,10 +83,10 @@
 </section>
 
 <section class="m-4">
-  <h2 class="mt-2 mb-4" style="text-decoration-line: underline">Bugs</h2>
+  <h2 class="mt-2 mb-4" style="text-decoration-line: underline">Support</h2>
   <p class="lead">
-    The module is tested and we did not spotted any bug, but if you occurred any
-    bug/problem please <strong><a href="mailto:kontakt@myodoo.pl">contact us</a></strong>
+    The module comes with automated tests. If you find a bug or need a change,
+    please <strong><a href="mailto:kontakt@myodoo.pl">contact us</a></strong>.
   </p>
 </section>
 
