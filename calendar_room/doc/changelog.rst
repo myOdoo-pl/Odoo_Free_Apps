@@ -1,6 +1,6 @@
-v1.0.0 (18.0 / 19.0)
-====================
-* Port to Odoo 18.0 and 19.0, rewritten synchronisation:
+v1.0.0 (18.0, 19.0, 20.0) / v2.0.0 (17.0)
+=========================================
+* Port to Odoo 18.0, 19.0 and 20.0 (and 17.0.2.0.0), rewritten synchronisation:
 
   * a room change moves the existing booking (no delete and re-create),
     the double-booking check of Meeting Rooms still applies;
