@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="calendar_event_form_room" model="ir.ui.view">
+        <field name="name">calendar.event.form.room</field>
+        <field name="model">calendar.event</field>
+        <field name="inherit_id" ref="calendar.view_calendar_event_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='location']" position="after">
+                <field name="room_id" options="{'no_create': True}" readonly="not user_can_edit"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_calendar_event_form_quick_create_room" model="ir.ui.view">
+        <field name="name">calendar.event.form.quick_create.room</field>
+        <field name="model">calendar.event</field>
+        <field name="inherit_id" ref="calendar.view_calendar_event_form_quick_create"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[field[@name='location']]" position="after">
+                <div class="d-flex align-items-center" colspan="2">
+                    <i class="fa fa-building-o text-600" title="Room"/>
+                    <field name="room_id" nolabel="1" placeholder="Room"
+                        options="{'no_create': True}" class="w-100 mb-0"/>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_calendar_event_calendar_room" model="ir.ui.view">
+        <field name="name">calendar.event.calendar.room</field>
+        <field name="model">calendar.event</field>
+        <field name="inherit_id" ref="calendar.view_calendar_event_calendar"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='location']" position="after">
+                <field name="room_id" invisible="not room_id" options="{'icon': 'fa fa-building-o'}"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_calendar_event_tree_room" model="ir.ui.view">
+        <field name="name">calendar.event.list.room</field>
+        <field name="model">calendar.event</field>
+        <field name="inherit_id" ref="calendar.view_calendar_event_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='location']" position="after">
+                <field name="room_id" optional="show" readonly="recurrency"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_calendar_event_search_room" model="ir.ui.view">
+        <field name="name">calendar.event.search.room</field>
+        <field name="model">calendar.event</field>
+        <field name="inherit_id" ref="calendar.view_calendar_event_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='location']" position="after">
+                <field name="room_id"/>
+            </xpath>
+            <xpath expr="//filter[@name='responsible']" position="after">
+                <filter string="Room" name="groupby_room" context="{'group_by': 'room_id'}"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
