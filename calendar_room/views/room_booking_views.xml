@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="room_booking_view_form_calendar" model="ir.ui.view">
+        <field name="name">room.booking.form.calendar</field>
+        <field name="model">room.booking</field>
+        <field name="inherit_id" ref="room.room_booking_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='organizer_id']" position="after">
+                <field name="calendar_event_id" invisible="not calendar_event_id"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
