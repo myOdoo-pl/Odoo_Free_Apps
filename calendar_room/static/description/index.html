@@ -1,98 +1,137 @@
-<section class="">
-  <div class="row m-4">
-    <div class="col-8">
-      <h1 class="mt-4">Calendar Room Booker</h1>
-      <h2 style="color: #acacac">
-        Book a meeting room straight from a calendar event.
-      </h2>
-      <h3 style="color: #c1c1c1">Version: <strong>V17.</strong>2.0.0</h3>
-    </div>
-    <div class="col">
-      <div class="text-center">
-        <a href="https://myodoo.pl" target="_blank"
-          ><img
-            src="https://odoocdn.com/web/image/res.partner/1699140/image_512/VEGAFONE%20sp.%20z%20o.o?unique=65a731b"
-            style="width: 120px; padding: 1rem 0rem; margin: auto"
-            alt="myOdoo.pl"
-        /></a>
-      </div>
-      <h5 class="text-center">
-        Created and maintained by <br />
-        <strong>MyOdoo.pl</strong> <br />
-        assistance and support <br />
-        <strong><a href="mailto:kontakt@myodoo.pl">kontakt@myodoo.pl</a></strong>
-      </h5>
-    </div>
-  </div>
-</section>
-
-<section class="m-4">
-  <h2 class="mt-2 mb-4" style="text-decoration-line: underline">Description</h2>
-  <p class="lead">
-    Odoo Enterprise ships the <strong>Meeting Rooms</strong> app, but a calendar
-    event and a room booking know nothing about each other.
-    This module links them.
-  </p>
-  <ul class="lead">
-    <li>Pick a <strong>Room</strong> on a calendar event &ndash; the room is booked for the event time.</li>
-    <li>Time, duration, room, all-day and privacy changes update the booking.</li>
-    <li>Archiving or deleting the event frees the room.</li>
-    <li>Recurrent events book every occurrence.</li>
-    <li>Moving or deleting the booking in Meeting Rooms (e.g. Gantt drag and drop) updates the event.</li>
-    <li>Double booking is refused by the Meeting Rooms availability check.</li>
-    <li>Private events appear as &quot;Private meeting&quot; in Meeting Rooms.</li>
-    <li>The room fills an empty event location, so invitations show it.</li>
-  </ul>
-</section>
-
-<section class="m-4">
-  <h2 class="mt-2 mb-4" style="text-decoration-line: underline">Usage</h2>
+<section class="container">
   <div class="row">
-    <div class="col-auto">
-      <p>Select a room while creating a new calendar event.</p>
-      <br />
-      <img
-        src="room.png"
-        class="img-fluid"
-        alt="Room field on a calendar event"
-        style="width: 600px; height: 400px"
-      />
-      <br />
-      <p>
-        After saving the event, the room is booked in Meeting Rooms. <br />
-        Later changes to the event are applied to the booking automatically.
+    <div class="col-12 text-center" style="padding-top: 24px">
+      <h2 style="color: #714b67; font-weight: 700">Calendar Room Booker</h2>
+      <h4 style="color: #6c757d; font-weight: 400">Book a meeting room straight from a calendar event</h4>
+    </div>
+    <div class="col-lg-10 offset-lg-1" style="padding-top: 16px">
+      <p class="lead text-center">
+        In Odoo Enterprise the <strong>Calendar</strong> and the <strong>Meeting Rooms</strong> app do not
+        know about each other: the meeting is planned in one app and the room is booked in the other.
+        This module links them. Choose a room on the event and the booking is created, moved and
+        released together with the event.
       </p>
     </div>
   </div>
 </section>
 
-<section class="m-4">
-  <h2 class="mt-2 mb-4" style="text-decoration-line: underline">
-    Installation
-  </h2>
-  <p class="lead">
-    Requires the <strong>Calendar</strong> and <strong>Meeting Rooms</strong>
-    (Enterprise) apps.
-  </p>
-  <hr />
-  <p class="lead">
-    Download &rarr; Unzip &rarr; Move to your addons directory &rarr; Update the
-    apps list &rarr; Find "Calendar Room Booker" module &rarr; Install
-    module
-  </p>
+<section class="container">
+  <h3 class="text-center" style="color: #714b67; margin-top: 48px; margin-bottom: 16px">Key features</h3>
+  <div class="row">
+    <div class="col-md-6" style="padding: 8px">
+      <div style="border: 1px solid #dee2e6; border-radius: 8px; padding: 16px; margin: 4px">
+        <h5 style="color: #714b67; font-weight: 600">Room on the event</h5>
+        <p style="margin-bottom: 0">A <strong>Room</strong> field on the event form, in quick create, in the calendar popup and in the list view. Filter and group events by room.</p>
+      </div>
+    </div>
+    <div class="col-md-6" style="padding: 8px">
+      <div style="border: 1px solid #dee2e6; border-radius: 8px; padding: 16px; margin: 4px">
+        <h5 style="color: #714b67; font-weight: 600">The booking follows the event</h5>
+        <p style="margin-bottom: 0">Changing the time, duration, all-day flag, room or organizer updates the booking. Archiving or deleting the event frees the room.</p>
+      </div>
+    </div>
+    <div class="col-md-6" style="padding: 8px">
+      <div style="border: 1px solid #dee2e6; border-radius: 8px; padding: 16px; margin: 4px">
+        <h5 style="color: #714b67; font-weight: 600">No double booking</h5>
+        <p style="margin-bottom: 0">The availability check of Meeting Rooms applies: an event cannot take a room that is already booked for that time.</p>
+      </div>
+    </div>
+    <div class="col-md-6" style="padding: 8px">
+      <div style="border: 1px solid #dee2e6; border-radius: 8px; padding: 16px; margin: 4px">
+        <h5 style="color: #714b67; font-weight: 600">Recurring events</h5>
+        <p style="margin-bottom: 0">Every occurrence books the room. Changing one, the following or all occurrences keeps the bookings in step.</p>
+      </div>
+    </div>
+    <div class="col-md-6" style="padding: 8px">
+      <div style="border: 1px solid #dee2e6; border-radius: 8px; padding: 16px; margin: 4px">
+        <h5 style="color: #714b67; font-weight: 600">Changes made in Meeting Rooms</h5>
+        <p style="margin-bottom: 0">Move a booking in the Gantt view and the event moves with it. Delete the booking and the room is removed from the event.</p>
+      </div>
+    </div>
+    <div class="col-md-6" style="padding: 8px">
+      <div style="border: 1px solid #dee2e6; border-radius: 8px; padding: 16px; margin: 4px">
+        <h5 style="color: #714b67; font-weight: 600">Private events stay private</h5>
+        <p style="margin-bottom: 0">Bookings of private events are shown as &quot;Private meeting&quot;, so the title is not visible in Meeting Rooms.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="m-4">
-  <h2 class="mt-2 mb-4" style="text-decoration-line: underline">Support</h2>
-  <p class="lead">
-    The module comes with automated tests. If you find a bug or need a change,
-    please <strong><a href="mailto:kontakt@myodoo.pl">contact us</a></strong>.
-  </p>
+<section class="container">
+  <h3 class="text-center" style="color: #714b67; margin-top: 48px; margin-bottom: 16px">Choose a room on the event</h3>
+  <p class="text-center" style="margin-bottom: 16px">The room is booked for the time of the event. An empty location is filled with the room name, so the invitation shows where the meeting takes place.</p>
+  <img src="event_form.png" class="img-fluid d-block mx-auto"
+       style="border: 1px solid #dee2e6; border-radius: 4px" alt="Choose a room on the event"/>
 </section>
 
-<section class="m-4">
-  <h2 class="mt-2 mb-4" style="text-decoration-line: underline">Credits</h2>
-  <p class="lead">
-    <strong>myOdoo.pl</strong> &mdash; <a href="https://myodoo.pl">https://myodoo.pl</a>
+<section class="container">
+  <h3 class="text-center" style="color: #714b67; margin-top: 48px; margin-bottom: 16px">Or right away in quick create</h3>
+  <p class="text-center" style="margin-bottom: 16px">Click a free slot in the calendar, type a title and pick a room.</p>
+  <img src="quick_create.png" class="img-fluid d-block mx-auto"
+       style="border: 1px solid #dee2e6; border-radius: 4px" alt="Or right away in quick create"/>
+</section>
+
+<section class="container">
+  <h3 class="text-center" style="color: #714b67; margin-top: 48px; margin-bottom: 16px">See the room in the calendar</h3>
+  <p class="text-center" style="margin-bottom: 16px">The room is shown in the event popup and can be used to filter and group the calendar.</p>
+  <img src="calendar_popover.png" class="img-fluid d-block mx-auto"
+       style="border: 1px solid #dee2e6; border-radius: 4px" alt="See the room in the calendar"/>
+</section>
+
+<section class="container">
+  <h3 class="text-center" style="color: #714b67; margin-top: 48px; margin-bottom: 16px">Bookings appear in Meeting Rooms</h3>
+  <p class="text-center" style="margin-bottom: 16px">Bookings made from the calendar sit next to bookings made directly in Meeting Rooms. Private events show as &quot;Private meeting&quot;.</p>
+  <img src="room_gantt.png" class="img-fluid d-block mx-auto"
+       style="border: 1px solid #dee2e6; border-radius: 4px" alt="Bookings appear in Meeting Rooms"/>
+</section>
+
+<section class="container">
+  <h3 class="text-center" style="color: #714b67; margin-top: 48px; margin-bottom: 16px">Each booking links to its event</h3>
+  <p class="text-center" style="margin-bottom: 16px">Open the event from the booking. Moving or deleting the booking updates the event.</p>
+  <img src="booking_form.png" class="img-fluid d-block mx-auto"
+       style="border: 1px solid #dee2e6; border-radius: 4px" alt="Each booking links to its event"/>
+</section>
+
+<section class="container">
+  <h3 class="text-center" style="color: #714b67; margin-top: 48px; margin-bottom: 16px">How to use</h3>
+  <div class="row"><div class="col-lg-8 offset-lg-2">
+    <ol>
+      <li>In <em>Meeting Rooms &gt; Configuration</em>, create your offices and rooms.</li>
+      <li>In <em>Calendar</em>, create an event and select a <strong>Room</strong>.</li>
+      <li>Save. The room is booked for the time of the event and appears in Meeting Rooms.</li>
+    </ol>
+  </div></div>
+</section>
+
+<section class="container">
+  <h3 class="text-center" style="color: #714b67; margin-top: 48px; margin-bottom: 16px">Good to know</h3>
+  <div class="row"><div class="col-lg-8 offset-lg-2">
+    <ul>
+      <li>If the room is already booked, the event is not saved and Odoo shows the message &quot;Room &hellip; is already booked during the selected time slot&quot;.</li>
+      <li>All-day events book the room for whole days in the organizer's time zone.</li>
+      <li>Removing the room from an event deletes its booking.</li>
+      <li>Bookings made directly in Meeting Rooms are not turned into calendar events.</li>
+    </ul>
+  </div></div>
+</section>
+
+<section class="container">
+  <h3 class="text-center" style="color: #714b67; margin-top: 48px; margin-bottom: 16px">Requirements and installation</h3>
+  <div class="row"><div class="col-lg-8 offset-lg-2">
+    <ul>
+      <li>Odoo Enterprise with the <strong>Calendar</strong> and <strong>Meeting Rooms</strong> apps.</li>
+      <li>No external services: no data leaves your database.</li>
+      <li>Copy the module to your addons directory, update the Apps list and install
+        <em>Calendar Room Booker</em>.</li>
+      <li><strong>Upgrading from 17.0.1.0.0:</strong> update the module as usual. Bookings made directly in Meeting Rooms, which version 1.0.0 hid, become visible again. Bookings of archived events are removed and bookings of private events are renamed to &quot;Private meeting&quot;.</li>
+    </ul>
+  </div></div>
+</section>
+
+<section class="container" style="padding-bottom: 32px">
+  <h3 class="text-center" style="color: #714b67; margin-top: 48px; margin-bottom: 16px">Support</h3>
+  <p class="lead text-center">
+    Questions, problems or ideas? Write to
+    <a href="mailto:kontakt@myodoo.pl">kontakt@myodoo.pl</a>.
   </p>
 </section>
